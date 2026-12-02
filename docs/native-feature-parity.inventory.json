@@ -13823,7 +13823,7 @@
     },
     {
       "file": "src/components/native/NativeStudyFolder.tsx",
-      "sha256": "ddb54d39612eb3ca986b828a76356af3f05733062eb757a0d5e327eed5b6fbba",
+      "sha256": "7ff34365d0915745fd74880a19ea08fcc9a53743033d5d438b64769911003c8f",
       "boundary": "client",
       "imports": [
         "@/components/ConfirmProvider",
@@ -15403,7 +15403,7 @@
     },
     {
       "file": "src/components/study-folder/StudyFolderClient.tsx",
-      "sha256": "6cfff698c1210a4de0e042b57c0bcb53a0ac52593e7fd1e6003690e69ea90744",
+      "sha256": "44f23b48b593b8a320014acd2191e0f6d02fcb528d767921a0f01e7fd48418b0",
       "boundary": "client",
       "imports": [
         "@/components/I18nProvider",
@@ -20767,7 +20767,7 @@
     },
     {
       "file": "src/lib/i18n/messages/de.ts",
-      "sha256": "8e122f4031913fc2fa581829d6d82a847e2fefe98e7bb32fc1a190d518116a77",
+      "sha256": "941cf5a26ee67404a23cea270ddbb820470ab7747be870a1465a2a5545328794",
       "boundary": "context-dependent",
       "imports": [
         "../core",
@@ -20782,7 +20782,7 @@
     },
     {
       "file": "src/lib/i18n/messages/en.ts",
-      "sha256": "d1bcd4f6f02de655e4e6d8b3638cb57b2d496581bc0b9de1d54e608a92008a70",
+      "sha256": "9814f1bb11ad16552e82e0a44bf33fd0e7f4018fc851658aa099cf31b5e84623",
       "boundary": "context-dependent",
       "imports": [
         "../core",
@@ -20797,7 +20797,7 @@
     },
     {
       "file": "src/lib/i18n/messages/es.ts",
-      "sha256": "25e0dea2fbea0139c8dbe6a477cdb3c90d3802d1029d2aa206af1a66e2409a0d",
+      "sha256": "8467c1778ac8bf3ea4c5d0b2accd0254685607b4e42f49179aef9417d7a31f95",
       "boundary": "context-dependent",
       "imports": [
         "../core",
@@ -20812,7 +20812,7 @@
     },
     {
       "file": "src/lib/i18n/messages/fr.ts",
-      "sha256": "e34fd26478744d64d66b18230570d2bc20547b9f61da5b7acc8472ac938a8609",
+      "sha256": "2cb6b0a1bcd23c5965eda2c746566a2c74ac23b7611a4b5d98929158635fd83f",
       "boundary": "context-dependent",
       "imports": [
         "../core",
@@ -20895,7 +20895,7 @@
     },
     {
       "file": "src/lib/i18n/messages/nl.ts",
-      "sha256": "b81d161a6910889e6da6b3a03e3845aa63cd81954548eb89db8c13656acc7a7c",
+      "sha256": "29f11c5e33009bdb803950b7839a3c45fa11cac5df81872ae07cefe1d4d5150d",
       "boundary": "context-dependent",
       "imports": [
         "./kompas/nl"
@@ -83350,7 +83350,7 @@
     },
     {
       "file": "src/components/native/NativeStudyFolder.tsx",
-      "sha256": "ddb54d39612eb3ca986b828a76356af3f05733062eb757a0d5e327eed5b6fbba",
+      "sha256": "7ff34365d0915745fd74880a19ea08fcc9a53743033d5d438b64769911003c8f",
       "boundary": "client",
       "imports": [
         "@/components/ConfirmProvider",
@@ -84839,7 +84839,7 @@
     },
     {
       "file": "src/components/study-folder/StudyFolderClient.tsx",
-      "sha256": "6cfff698c1210a4de0e042b57c0bcb53a0ac52593e7fd1e6003690e69ea90744",
+      "sha256": "44f23b48b593b8a320014acd2191e0f6d02fcb528d767921a0f01e7fd48418b0",
       "boundary": "client",
       "imports": [
         "@/components/I18nProvider",
