@@ -192,6 +192,9 @@
     "source-map-js": "1.2.2",
     "@prisma/config@7.10.0": {
       "effect": "3.22.1"
+    },
+    "engine.io-client@6.6.6": {
+      "ws": "8.23.1"
     }
   }
 }
